@@ -893,14 +893,21 @@ a > code {
   gap: 0.8rem 1.6rem;
 }
 
-.footer-layout nav a {
+.footer-layout nav a,
+.footer-layout nav button {
+  padding: 0;
   color: var(--light-dimmed);
   font-family: var(--typeface-title);
   font-size: 0.85rem;
+  background: none;
+  border: 0;
+  cursor: pointer;
 }
 
 .footer-layout nav a:hover,
-.footer-layout nav a:focus {
+.footer-layout nav a:focus,
+.footer-layout nav button:hover,
+.footer-layout nav button:focus {
   color: var(--highlight);
 }
 
