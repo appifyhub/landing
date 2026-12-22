@@ -21,14 +21,20 @@ CookieConsent.run({
         necessary: {
             readOnly: true
         },
-        analytics: {}
+        analytics: {
+            autoClear: {
+                cookies: [
+                    { name: /^_ga/ }
+                ]
+            }
+        }
     },
     language: {
         default: "en",
         translations: {
             en: {
                 consentModal: {
-                    title: "Hello developer, it's cookie time!",
+                    title: "It's cookie time!",
                     description: "We use cookies to improve your overall experience. We don't sell your data, but we do have analytics! The choice is yours, we recommend keeping the cookies on.",
                     closeIconLabel: "",
                     acceptAllBtn: "Accept all",

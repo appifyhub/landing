@@ -64,3 +64,16 @@ body {
 .policy-back-icon {
   margin-bottom: -0.3rem;
 }
+
+.policy-link-button {
+  padding: 0;
+  color: var(--primary);
+  font: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.policy-link-button:hover {
+  color: var(--highlight);
+}
