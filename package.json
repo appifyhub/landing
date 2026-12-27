@@ -3,7 +3,7 @@
   "version": "2.4.0",
   "description": "AppifyHub's landing page",
   "author": "AppifyHub <contact@appifyhub.com>",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+ssh://git@github.com/appifyhub/landing.git"
